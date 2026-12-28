@@ -9,14 +9,12 @@
     "lint": "npx -y eslint index.html --fix"
   },
   "engines": {
-    "node": ">= 20"
+    "node": ">= 26"
   },
   "devDependencies": {
-    "eslint": "^10.2.0",
-    "eslint-plugin-html": "^8.1.4",
-    "stylelint": "^17.6.0",
-    "stylelint-config-standard": "^40.0.0",
-    "vite": "^8.4.4",
+    "eslint": "^10.17.0",
+    "eslint-plugin-html": "^8.2.1",
+    "vite": "^8.4.6",
     "vite-plugin-html": "^3.2.2"
   }
 }
